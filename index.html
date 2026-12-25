@@ -77,17 +77,18 @@ header.site{
 .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
 /* ===== hero ===== */
-.hero{position:relative;width:100vw;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero{position:relative;width:100vw;min-height:92vh;display:flex;align-items:center;overflow:hidden}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero::after{
   content:"";position:absolute;inset:0;
-  background:linear-gradient(90deg,rgba(24,32,27,.62) 0%,rgba(24,32,27,.3) 48%,rgba(24,32,27,.06) 78%);
+  background:radial-gradient(ellipse 62% 58% at 50% 52%,rgba(24,32,27,.55) 0%,rgba(24,32,27,.28) 55%,rgba(24,32,27,.05) 100%),linear-gradient(180deg,rgba(24,32,27,.28) 0%,rgba(24,32,27,.08) 40%,rgba(24,32,27,.32) 100%);
 }
-.hero-inner{position:relative;z-index:2;padding:40px 20px 60px;color:#F6F1E6;width:100%;max-width:1600px;margin:0 auto;display:flex;flex-direction:column;justify-content:center}
-.hero-box{max-width:560px}
-.hero-kicker{font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;margin-bottom:18px;color:#E8C98F}
-.hero h1{font-size:56px;max-width:11ch;margin-bottom:20px;text-shadow:0 3px 24px rgba(0,0,0,.45)}
-.hero p{max-width:46ch;font-size:16.5px;color:rgba(246,241,230,.92);margin-bottom:28px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.hero-inner{position:relative;z-index:2;padding:80px 20px 90px;color:#F6F1E6;width:100%;max-width:1600px;margin:0 auto;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero-box{max-width:840px}
+.hero-kicker{font-size:15px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;margin-bottom:18px;color:#E8C98F}
+.hero h1{font-size:64px;max-width:11ch;margin:0 auto 22px;text-shadow:0 3px 24px rgba(0,0,0,.45)}
+.hero p{max-width:52ch;font-size:19px;color:rgba(246,241,230,.95);margin:0 auto 32px;text-shadow:0 2px 16px rgba(0,0,0,.4)}
+.hero .btn{padding:18px 40px;font-size:16.5px}
 .hero-bottom{position:absolute;left:20px;right:20px;bottom:24px;display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:rgba(246,241,230,.75);z-index:2}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:10px;
@@ -264,8 +265,8 @@ footer.site{background:var(--ink);color:#CFC9BC;padding:88px 0 40px}
   .nav-links{display:flex}
   .burger{display:none}
   .mobile-menu{display:none!important}
-  .hero h1{font-size:70px}
-  .hero-box{max-width:560px}
+  .hero h1{font-size:86px}
+  .hero-box{max-width:840px}
   .hero-bottom{left:40px;right:40px}
   .section-head{flex-direction:row;justify-content:space-between;align-items:flex-end}
   .section-head h2{font-size:44px}
@@ -284,8 +285,8 @@ footer.site{background:var(--ink);color:#CFC9BC;padding:88px 0 40px}
 @media(min-width:1100px){
   .product-grid{grid-template-columns:repeat(3,1fr)}
   .review-grid{grid-template-columns:repeat(3,1fr)}
-  .hero h1{font-size:78px}
-  .hero-box{max-width:580px}
+  .hero h1{font-size:98px}
+  .hero-box{max-width:880px}
   .reviews h2{font-size:48px}
 }
 /* ===== reservation ===== */
@@ -333,7 +334,7 @@ footer.site{background:var(--ink);color:#CFC9BC;padding:88px 0 40px}
 }
 
 /* ===== newsletter ===== */
-.newsletter{padding:90px 0 0;background:var(--cream)}
+.newsletter{padding:90px 0 100px;background:var(--cream)}
 .nl-panel{
   position:relative;background:var(--forest);border-radius:18px;
   padding:70px 24px 44px;color:var(--cream);margin-top:60px;
@@ -488,7 +489,7 @@ footer.site{background:var(--ink);color:#CFC9BC;padding:88px 0 40px}
         <div class="count-box"><p class="count-num" id="cdMins">00</p><p class="count-lbl">Mins</p></div>
         <div class="count-box"><p class="count-num" id="cdSecs">00</p><p class="count-lbl">Secs</p></div>
       </div>
-      <button class="reserve-btn" id="openReserve">填写信息立即预约</button>
+      <button class="reserve-btn" id="openReserve">Reserve early access</button>
     </div>
   </div>
 </section>
